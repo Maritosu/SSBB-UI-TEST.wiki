@@ -1,1 +1,1 @@
-Welcome to the SSBB-UI-TEST wiki!
+The wiki for the SSBB UI Test Project!

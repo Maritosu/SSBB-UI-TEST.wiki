@@ -19,3 +19,6 @@ now youre free to edit the project though keep in mind you better should have th
 
 For more info and research of construct 3 visit this link:
 https://www.construct.net/en/make-games/manuals/construct-3
+
+Buy construct 3:
+https://www.construct.net/en/make-games/buy-construct
